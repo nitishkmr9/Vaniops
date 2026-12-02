@@ -1,0 +1,6 @@
+{
+  "name": "VaniOps Live",
+  "description": "Real-time voice-to-voice Enterprise Knowledge & Decision Agent for manufacturing plant floor and maintenance technicians.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
